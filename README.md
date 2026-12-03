@@ -48,8 +48,6 @@ sudo bless --mount ~/livemount --bootefi --create-snapshot
 ```
 ## Reboot and the annoying rounded corners are gone.
 
-### I have already done the work for you and have ready DarkAqua.car files for the most recent macOS. The specific png that is responsible for this change has been created like the original with a subtle 3px corner radius being the difference.
-
 ---  
 #### Caveat  
 > This must be done everytime there is a macOS update, the kind of update that requires you to restart, after rebooting it is back to same bullshit.
